@@ -51,8 +51,7 @@ async function readdata() {
                     <p class="desc">${render.ides}</p>
                     <p class="price">₹${render.iprice}</p>
                     <div class="btn-group">
-                        <button class="btn btn-success" onclick="editItem('${docSnap.id}')">Edit</button>
-                        <button class="btn btn-danger" onclick="deleteItem('${docSnap.id}')">Delete</button>
+                        <button class="btn btn-success" onclick="cart()">add to cart</button>
                     </div>
                 </div>
             </div>`;
@@ -60,3 +59,4 @@ async function readdata() {
 }
 
 readdata()
+
